@@ -1,4 +1,4 @@
-	MASTERNODE SETUP FOR UBUNTU 16.04 64BIT WITH GUI WALLET
+## Masternode setup for ubuntu 16.04 64BIT with GUI wallet
 
 Static public IP and open ports are essential!
 
