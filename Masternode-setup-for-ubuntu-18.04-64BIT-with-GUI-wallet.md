@@ -1,4 +1,4 @@
-## MASTERNODE SETUP FOR UBUNTU 18.04 64BIT WITH GUI WALLET
+## Masternode setup for ubuntu 18.04 64BIT with GUI wallet
 
 Static public IP and open ports are essential!
 
